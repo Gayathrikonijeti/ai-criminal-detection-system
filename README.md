@@ -31,7 +31,7 @@ Real-time surveillance and face recognition for criminal identification using **
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Sasankakonakalla/ai-criminal-detection-system-.git
+   git clone https://github.com/Gayathrikonijeti/ai-criminal-detection-system-.git
    cd ai-criminal-detection-system-
    ```
 
